@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ddoa4n86iwqur"]
+
+[ext_resource type="Texture2D" uid="uid://c7my7h3i2u8ou" path="res://MFG Gae Jam Assets/placeholder ground.png" id="1_yh8r4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w81s2"]
+size = Vector2(3718, 189)
+
+[node name="Ground" type="StaticBody2D" unique_id=2141989284]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2116014624]
+position = Vector2(8.000061, 872)
+scale = Vector2(1.6387664, 0.30402377)
+texture = ExtResource("1_yh8r4")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1791930371]
+position = Vector2(1869, 974.5)
+shape = SubResource("RectangleShape2D_w81s2")

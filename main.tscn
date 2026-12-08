@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://nuhkmyactf6k"]
+
+[ext_resource type="PackedScene" uid="uid://b4t5kjh6n7mhj" path="res://bg.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://ddoa4n86iwqur" path="res://ground.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bsofee4f2fhhj" path="res://not_miku.tscn" id="3_h2yge"]
+
+[node name="Main" type="Node" unique_id=110808343]
+
+[node name="Bg" parent="." unique_id=1691215917 instance=ExtResource("1_ig7tw")]
+
+[node name="Ground" parent="." unique_id=2141989284 instance=ExtResource("2_0xm2m")]
+position = Vector2(-62, 4)
+
+[node name="CharacterBody2D" parent="." unique_id=1649115486 instance=ExtResource("3_h2yge")]
+position = Vector2(269, 905)
+scale = Vector2(0.06, 0.06)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1429090325]
+position = Vector2(960, 540)
