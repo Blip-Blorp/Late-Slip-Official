@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://nuhkmyactf6k"]
+
+[ext_resource type="Script" uid="uid://b8qhssn74a0ud" path="res://main.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://b4t5kjh6n7mhj" path="res://scenes/bg.tscn" id="2_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://ddoa4n86iwqur" path="res://scenes/ground.tscn" id="3_tefeu"]
+[ext_resource type="PackedScene" uid="uid://bn4rt7kgxvjsp" path="res://knob.tscn" id="4_85g3d"]
+[ext_resource type="PackedScene" uid="uid://bsofee4f2fhhj" path="res://scenes/not_miku.tscn" id="4_o6xl0"]
+[ext_resource type="PackedScene" uid="uid://c7bi12xja5ipv" path="res://scenes/hud.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://c760saw1uu7oh" path="res://game_over.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://dkc0mtmchl2qq" path="res://title_screen.tscn" id="7_o6xl0"]
+[ext_resource type="AudioStream" uid="uid://b7i06jbktkpba" path="res://MFG Gae Jam Assets/slimeyfox-gameotoon-481311.mp3" id="8_tipki"]
+
+[node name="Main" type="Node" unique_id=110808343]
+script = ExtResource("1_jyhfs")
+
+[node name="Bg" parent="." unique_id=1691215917 instance=ExtResource("2_tbgi4")]
+
+[node name="Ground" parent="." unique_id=2141989284 instance=ExtResource("3_tefeu")]
+position = Vector2(7, 63)
+
+[node name="NotMiku" parent="." unique_id=1649115486 instance=ExtResource("4_o6xl0")]
+z_index = 1
+position = Vector2(39.00001, 444)
+scale = Vector2(0.06, 0.06)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1429090325]
+position = Vector2(960, 540)
+
+[node name="HUD" parent="." unique_id=1421047321 instance=ExtResource("5_tbgi4")]
+
+[node name="Knob" type="CanvasLayer" parent="." unique_id=1928875400]
+
+[node name="Knob" parent="Knob" unique_id=1160389393 instance=ExtResource("4_85g3d")]
+
+[node name="Game_Over" parent="." unique_id=698083135 instance=ExtResource("6_tefeu")]
+process_mode = 2
+
+[node name="TitleScreen" parent="." unique_id=352461947 instance=ExtResource("7_o6xl0")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1552786082]
+stream = ExtResource("8_tipki")
+autoplay = true
+parameters/looping = true
+
+[node name="Instructions" type="Label" parent="." unique_id=163015770]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -357.0
+offset_top = -288.0
+offset_right = 376.0
+offset_bottom = -192.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 70
+text = "Press SPACE to Play"
+horizontal_alignment = 1
+uppercase = true

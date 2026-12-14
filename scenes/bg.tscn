@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b4t5kjh6n7mhj"]
+
+[ext_resource type="Texture2D" uid="uid://bajhyjtjcnkil" path="res://MFG Gae Jam Assets/sky parallax bg.png" id="1_5vsr6"]
+[ext_resource type="Texture2D" uid="uid://b0hniw84gsafj" path="res://MFG Gae Jam Assets/parallax bg 1.png" id="2_5vsr6"]
+[ext_resource type="Texture2D" uid="uid://d3tbysnmx88x6" path="res://MFG Gae Jam Assets/parallax bg 2.png" id="3_5vsr6"]
+[ext_resource type="Texture2D" uid="uid://d3qwoqqmunr0x" path="res://MFG Gae Jam Assets/parallax bg 3.png" id="4_w68nc"]
+[ext_resource type="Texture2D" uid="uid://clndihasmsj14" path="res://MFG Gae Jam Assets/redness.png" id="5_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://f78j8edyvokr" path="res://MFG Gae Jam Assets/darkness.png" id="6_r6ch1"]
+
+[node name="Bg" type="ParallaxBackground" unique_id=1691215917]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=237468304]
+position = Vector2(1, -1.9999847)
+scale = Vector2(2.3298612, 2.0956793)
+texture = ExtResource("1_5vsr6")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1625358561]
+motion_mirroring = Vector2(1150, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=1479880340]
+position = Vector2(3.000001, -28.000002)
+scale = Vector2(4.6, 5.161)
+texture = ExtResource("2_5vsr6")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=322946991]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=213267236]
+position = Vector2(2, 63)
+scale = Vector2(2, 1.753)
+texture = ExtResource("3_5vsr6")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1962893696]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=696822179]
+position = Vector2(1, 215)
+scale = Vector2(2, 1.295)
+texture = ExtResource("4_w68nc")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1460522977]
+modulate = Color(1, 1, 1, 0.23529412)
+position = Vector2(279, 236)
+scale = Vector2(1.4588542, 1)
+texture = ExtResource("5_bf1jy")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=241719770]
+modulate = Color(1, 1, 1, 0.23529412)
+position = Vector2(279, 236)
+scale = Vector2(1.4588542, 1)
+texture = ExtResource("6_r6ch1")

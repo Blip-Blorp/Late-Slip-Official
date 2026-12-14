@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://brg5kokc6niw4"
+path="res://.godot/imported/u_edtmwfwu7c-metal-pipe-329305.mp3-59ba8ff6f6e2426a2a979d4381cb7a0f.mp3str"
+
+[deps]
+
+source_file="res://MFG Gae Jam Assets/u_edtmwfwu7c-metal-pipe-329305.mp3"
+dest_files=["res://.godot/imported/u_edtmwfwu7c-metal-pipe-329305.mp3-59ba8ff6f6e2426a2a979d4381cb7a0f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

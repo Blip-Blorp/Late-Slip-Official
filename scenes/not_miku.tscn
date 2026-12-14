@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bsofee4f2fhhj"]
+
+[ext_resource type="Script" uid="uid://ctk3xxsdyx56f" path="res://not_miku.gd" id="1_45s2b"]
+[ext_resource type="Texture2D" uid="uid://cq38ttjnjg16y" path="res://MFG Gae Jam Assets/Idle.png" id="2_45s2b"]
+[ext_resource type="Texture2D" uid="uid://dulurv4a3ro2b" path="res://MFG Gae Jam Assets/jump1.png" id="3_45s2b"]
+[ext_resource type="Texture2D" uid="uid://lp8bfbkvf2g" path="res://MFG Gae Jam Assets/jump2.png" id="4_pewa6"]
+[ext_resource type="Texture2D" uid="uid://gvyl8fi7g3bs" path="res://MFG Gae Jam Assets/run2 BETTER.png" id="5_4dh3l"]
+[ext_resource type="Texture2D" uid="uid://blwr2p8ke1l0b" path="res://MFG Gae Jam Assets/run1.png" id="6_dl6vk"]
+[ext_resource type="Texture2D" uid="uid://bol8uw4ccnxjs" path="res://MFG Gae Jam Assets/run3.png" id="7_nies5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ia7dt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_45s2b")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_45s2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_pewa6")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("5_4dh3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dl6vk")
+}, {
+"duration": 1.5,
+"texture": ExtResource("7_nies5")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ji1nh"]
+size = Vector2(1257, 3141.3125)
+
+[node name="NotMiku" type="CharacterBody2D" unique_id=1649115486]
+script = ExtResource("1_45s2b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=232898810]
+position = Vector2(-1452, -329)
+scale = Vector2(4.58109, 4.6199346)
+sprite_frames = SubResource("SpriteFrames_ia7dt")
+animation = &"jump"
+autoplay = "idle"
+frame_progress = 0.13699707
+
+[node name="RunCol" type="CollisionShape2D" parent="." unique_id=401545872]
+position = Vector2(580, -49)
+shape = SubResource("RectangleShape2D_ji1nh")

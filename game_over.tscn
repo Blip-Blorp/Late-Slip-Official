@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c760saw1uu7oh"]
+
+[ext_resource type="Texture2D" uid="uid://b8b3e6ldcjwrc" path="res://MFG Gae Jam Assets/White.png" id="1_yxx3c"]
+[ext_resource type="Texture2D" uid="uid://bu5kfyml7eftm" path="res://MFG Gae Jam Assets/Untitled60_20261213011139.png" id="2_ccer4"]
+[ext_resource type="AudioStream" uid="uid://brg5kokc6niw4" path="res://MFG Gae Jam Assets/u_edtmwfwu7c-metal-pipe-329305.mp3" id="3_ccer4"]
+
+[node name="Game_Over" type="CanvasLayer" unique_id=698083135]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1238997247]
+position = Vector2(619.75, 346.25)
+scale = Vector2(1.1302596, 1.0683355)
+texture = ExtResource("1_yxx3c")
+
+[node name="Instructions" type="Label" parent="." unique_id=820128418]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = -178.0
+offset_right = 553.0
+offset_bottom = -82.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6915103, 0, 0.26440993, 1)
+theme_override_font_sizes/font_size = 70
+text = "womp womp"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="Button" type="Button" parent="." unique_id=471314253]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 160.0
+offset_top = -34.0
+offset_right = 410.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+button_mask = 7
+text = "Try Again?"
+
+[node name="Notmikudead" type="Sprite2D" parent="." unique_id=1598040086]
+position = Vector2(276.68753, 336.5)
+scale = Vector2(0.52220047, 0.6041666)
+texture = ExtResource("2_ccer4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=744282090]
+stream = ExtResource("3_ccer4")

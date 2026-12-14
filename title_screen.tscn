@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dkc0mtmchl2qq"]
+
+[ext_resource type="Script" uid="uid://blc8eyggh6td5" path="res://title_screen.gd" id="1_ak2if"]
+[ext_resource type="Texture2D" uid="uid://cho75gsob0dyy" path="res://MFG Gae Jam Assets/cover art.png" id="1_v6p8y"]
+
+[node name="TitleScreen" type="CanvasLayer" unique_id=352461947]
+script = ExtResource("1_ak2if")
+
+[node name="CoverArt" type="Sprite2D" parent="." unique_id=1721639812]
+position = Vector2(575, 330)
+scale = Vector2(0.60195315, 0.57124996)
+texture = ExtResource("1_v6p8y")
+
+[node name="Button" type="Button" parent="." unique_id=1335138391]
+offset_left = 341.0
+offset_top = 532.0
+offset_right = 803.0
+offset_bottom = 620.0
+theme_override_font_sizes/font_size = 40
+text = "PRESS TO START"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

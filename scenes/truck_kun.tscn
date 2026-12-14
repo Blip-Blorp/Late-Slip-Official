@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://be1j7l1tk1qnn"]
+
+[ext_resource type="Texture2D" uid="uid://cmybtafgqv8na" path="res://MFG Gae Jam Assets/truck-kun.png" id="1_vocm4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w81s2"]
+size = Vector2(201, 137)
+
+[node name="Truck-Kun" type="Area2D" unique_id=1741945368]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1276739855]
+position = Vector2(582.00006, 558)
+scale = Vector2(0.31305718, 0.33494762)
+texture = ExtResource("1_vocm4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=858892655]
+position = Vector2(608, 548)
+shape = SubResource("RectangleShape2D_w81s2")

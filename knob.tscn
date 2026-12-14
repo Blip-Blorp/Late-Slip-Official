@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://bn4rt7kgxvjsp"]
+
+[ext_resource type="Texture2D" uid="uid://dg3fxbvurenbf" path="res://MFG Gae Jam Assets/knob top.png" id="1_ixyjt"]
+[ext_resource type="Texture2D" uid="uid://b3qdo3l1evewk" path="res://MFG Gae Jam Assets/knob bg.png" id="1_vc37u"]
+[ext_resource type="Script" uid="uid://ddqmilbrlomqh" path="res://knob.gd" id="1_vq8ne"]
+
+[node name="Knob" type="Node2D" unique_id=1160389393]
+position = Vector2(794, 378.99997)
+scale = Vector2(0.4, 0.4)
+script = ExtResource("1_vq8ne")
+
+[node name="KnobBack" type="Sprite2D" parent="." unique_id=2083262191]
+position = Vector2(354, 313)
+scale = Vector2(0.8886719, 0.90375006)
+texture = ExtResource("1_vc37u")
+
+[node name="Knob" type="Marker2D" parent="." unique_id=958515347]
+position = Vector2(566, 368)
+
+[node name="KnobTop" type="Sprite2D" parent="Knob" unique_id=537797290]
+position = Vector2(-956.99994, -551.99994)
+scale = Vector2(0.77760416, 0.8183334)
+texture = ExtResource("1_ixyjt")
+centered = false
+
+[node name="knobPoint" type="Marker2D" parent="Knob/KnobTop" unique_id=573332337]
+position = Vector2(283.40787, -5.5325775)
+
+[node name="middlePoint" type="Marker2D" parent="Knob" unique_id=1479878879]
+position = Vector2(-185, -134)
+
+[node name="1" type="Label" parent="." unique_id=1027252698]
+offset_left = 379.0
+offset_top = 235.0
+offset_right = 438.0
+offset_bottom = 320.0
+theme_override_font_sizes/font_size = 40
+text = "1"
+horizontal_alignment = 1
+
+[node name="2" type="Label" parent="." unique_id=1748610404]
+offset_left = 460.0
+offset_top = 181.0
+offset_right = 519.0
+offset_bottom = 266.0
+theme_override_font_sizes/font_size = 40
+text = "2"
+horizontal_alignment = 1
+
+[node name="3" type="Label" parent="." unique_id=1001938845]
+offset_left = 564.0
+offset_top = 161.0
+offset_right = 623.0
+offset_bottom = 246.0
+theme_override_font_sizes/font_size = 40
+text = "3"
+horizontal_alignment = 1
+
+[node name="4" type="Label" parent="." unique_id=284559514]
+offset_left = 670.0
+offset_top = 201.0
+offset_right = 729.0
+offset_bottom = 286.0
+theme_override_font_sizes/font_size = 40
+text = "4"
+horizontal_alignment = 1
+
+[node name="5" type="Label" parent="." unique_id=989499366]
+offset_left = 710.0
+offset_top = 282.0
+offset_right = 769.0
+offset_bottom = 367.0
+theme_override_font_sizes/font_size = 40
+text = "5"
+horizontal_alignment = 1
+
+[node name="6" type="Label" parent="." unique_id=650209329]
+offset_left = 734.0
+offset_top = 405.0
+offset_right = 793.0
+offset_bottom = 490.0
+theme_override_font_sizes/font_size = 40
+text = "6"
+horizontal_alignment = 1
+
+[node name="7" type="Label" parent="." unique_id=1208388457]
+offset_left = 665.0
+offset_top = 498.0
+offset_right = 724.0
+offset_bottom = 583.0
+theme_override_font_sizes/font_size = 40
+text = "7"
+horizontal_alignment = 1
+
+[node name="8" type="Label" parent="." unique_id=1332218178]
+offset_left = 563.0
+offset_top = 526.0
+offset_right = 622.0
+offset_bottom = 611.0
+theme_override_font_sizes/font_size = 40
+text = "8"
+horizontal_alignment = 1
+
+[node name="9" type="Label" parent="." unique_id=1684197534]
+offset_left = 463.0
+offset_top = 500.0
+offset_right = 522.0
+offset_bottom = 585.0
+theme_override_font_sizes/font_size = 40
+text = "9"
+horizontal_alignment = 1
+
+[node name="10" type="Label" parent="." unique_id=1969071619]
+offset_left = 387.0
+offset_top = 440.0
+offset_right = 446.0
+offset_bottom = 525.0
+theme_override_font_sizes/font_size = 40
+text = "10"
+horizontal_alignment = 1
+
+[node name="11" type="Label" parent="." unique_id=1529085690]
+offset_left = 341.0
+offset_top = 326.0
+offset_right = 400.0
+offset_bottom = 411.0
+theme_override_colors/font_color = Color(0, 0.47058824, 1, 1)
+theme_override_font_sizes/font_size = 40
+text = "11"
+horizontal_alignment = 1
